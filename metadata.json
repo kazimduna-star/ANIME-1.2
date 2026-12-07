@@ -1,0 +1,6 @@
+{
+  "name": "AnimeOn - Смотреть аниме онлайн с бесплатным плеером",
+  "description": "Онлайн-кинотеатр AnimeOn: топ 100 аниме, онгоинги, бесплатный плеер со всеми озвучками (AniLibria, Kodik, Студийная Банда) и AI Сенсей.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
